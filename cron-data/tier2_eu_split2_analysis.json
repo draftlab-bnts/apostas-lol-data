@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T19:28:07.319Z",
+  "generated_at": "2026-11-29T20:02:33.912Z",
   "split_start": "2026-04-01",
   "line": 29.5,
   "stake": 100,
@@ -16,12 +16,12 @@
     "Rift Legends"
   ],
   "totals": {
-    "games_analyzed": 1617,
+    "games_analyzed": 1616,
     "2peel": {
-      "n": 353,
-      "hit": 44.2,
-      "profit": -6440,
-      "roi": -18.2,
+      "n": 352,
+      "hit": 44.3,
+      "profit": -6340,
+      "roi": -18,
       "breakeven": 54.1
     },
     "1peel+flex": {
@@ -32,10 +32,10 @@
       "breakeven": 54.1
     },
     "method_total": {
-      "n": 550,
-      "hit": 44.9,
-      "profit": -9305,
-      "roi": -16.9,
+      "n": 549,
+      "hit": 45,
+      "profit": -9205,
+      "roi": -16.8,
       "breakeven": 54.1
     }
   },
@@ -113,12 +113,12 @@
       }
     },
     "Prime League": {
-      "total_games": 234,
+      "total_games": 233,
       "2peel": {
-        "n": 45,
-        "hit": 42.2,
-        "profit": -985,
-        "roi": -21.9,
+        "n": 44,
+        "hit": 43.2,
+        "profit": -885,
+        "roi": -20.1,
         "breakeven": 54.1
       },
       "1peel+flex": {
@@ -129,10 +129,10 @@
         "breakeven": 54.1
       },
       "method_total": {
-        "n": 67,
-        "hit": 46.3,
-        "profit": -965,
-        "roi": -14.4,
+        "n": 66,
+        "hit": 47,
+        "profit": -865,
+        "roi": -13.1,
         "breakeven": 54.1
       }
     },
