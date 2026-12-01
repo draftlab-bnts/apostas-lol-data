@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-01",
+  "captures": [
+    {
+      "captured_at": "2026-12-01T00:38:35.029Z",
+      "ligas": [
+        "LCK",
+        "LPL"
+      ],
+      "fair_lines": []
+    },
+    {
+      "captured_at": "2026-12-01T00:38:35.613Z",
+      "ligas": [
+        "LEC",
+        "CBLOL"
+      ],
+      "fair_lines": []
+    }
+  ]
+}
