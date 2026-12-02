@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T00:48:50.969Z",
+  "generated_at": "2026-12-02T09:54:22.869Z",
   "split_start": "2026-04-01",
   "fair_adjustment": 0,
   "teams": {
@@ -144,8 +144,8 @@
       "n_games": 44
     },
     "RED Kalunga": {
-      "avg_kills": 26.78,
-      "n_games": 55
+      "avg_kills": 26.89,
+      "n_games": 54
     },
     "LOUD": {
       "avg_kills": 27.07,
@@ -156,8 +156,8 @@
       "n_games": 42
     },
     "Los Grandes": {
-      "avg_kills": 27.49,
-      "n_games": 69
+      "avg_kills": 27.59,
+      "n_games": 68
     },
     "Leviatan Esports": {
       "avg_kills": 25.96,
@@ -280,7 +280,7 @@
     "LEC": 13.99,
     "LCK": 14.51,
     "LPL": 14.52,
-    "CBLOL": 13.28,
+    "CBLOL": 13.29,
     "LCS": 12.93,
     "LFL": 16.27,
     "LES": 15.83
