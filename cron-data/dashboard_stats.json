@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T09:54:22.867Z",
+  "generated_at": "2026-12-03T14:14:13.253Z",
   "split_start": "2026-04-01",
   "line_fallback": 29.5,
   "line_sources": {
@@ -15,7 +15,7 @@
     "user_bet@1.84": 5,
     "user_bet@1.87": 9,
     "user_bet@1.80": 33,
-    "pinnacle_manual": 332,
+    "pinnacle_manual": 333,
     "user_bet@1.70_minus1": 15,
     "user_bet@1.83": 11,
     "user_bet@1.72": 25,
@@ -4102,7 +4102,7 @@
           "FURIA"
         ],
         "trigger": "2peel",
-        "line": 27.5,
+        "line": 26.5,
         "kills": 22,
         "hit_simulated": true,
         "profit_simulated": 850,
@@ -17362,7 +17362,7 @@
           "Leviatan Esports"
         ],
         "trigger": "1peel+flex",
-        "line": 26.5,
+        "line": 25.5,
         "kills": 41,
         "hit_simulated": false,
         "profit_simulated": -1000,
