@@ -1,33 +1,33 @@
 {
-  "generated_at": "2026-12-03T14:14:13.253Z",
+  "generated_at": "2026-12-04T20:12:32.331Z",
   "split_start": "2026-04-01",
   "line_fallback": 29.5,
   "line_sources": {
     "livestats_team_avg(total+total)/2": 1179,
+    "pinnacle_manual": 333,
+    "user_bet@1.76": 19,
+    "user_bet@1.95": 1,
+    "user_bet@1.80": 33,
+    "user_bet@1.78": 13,
+    "user_bet@1.90": 3,
+    "user_bet@1.70_minus1": 15,
+    "user_bet@1.77": 11,
+    "user_bet@1.99": 1,
+    "user_bet@1.96": 1,
+    "user_bet@1.69_minus1": 6,
+    "user_bet@1.68_minus1": 9,
+    "user_bet@1.72_minus1": 7,
     "user_bet@1.71_minus1": 16,
     "user_bet@1.79": 19,
     "user_bet@1.74": 15,
-    "user_bet@1.76": 19,
-    "user_bet@1.78": 13,
     "user_bet@1.75": 24,
     "user_bet@1.73": 11,
-    "user_bet@1.69_minus1": 6,
     "user_bet@1.84": 5,
     "user_bet@1.87": 9,
-    "user_bet@1.80": 33,
-    "pinnacle_manual": 333,
-    "user_bet@1.70_minus1": 15,
     "user_bet@1.83": 11,
     "user_bet@1.72": 25,
     "user_bet@1.81": 14,
     "user_bet@2.00": 1,
-    "user_bet@1.95": 1,
-    "user_bet@1.90": 3,
-    "user_bet@1.77": 11,
-    "user_bet@1.99": 1,
-    "user_bet@1.96": 1,
-    "user_bet@1.68_minus1": 9,
-    "user_bet@1.72_minus1": 7,
     "user_bet@1.86": 4,
     "user_bet@1.92": 3,
     "user_bet@1.61_minus1": 3,
@@ -815,15 +815,15 @@
       "hit": 63.7
     },
     {
-      "champ": "Caitlyn",
-      "role": "adc",
-      "n": 33,
-      "hit": 63.6
-    },
-    {
       "champ": "Yone",
       "role": "mid",
       "n": 22,
+      "hit": 63.6
+    },
+    {
+      "champ": "Caitlyn",
+      "role": "adc",
+      "n": 33,
       "hit": 63.6
     },
     {
@@ -941,15 +941,15 @@
       "hit": 57.7
     },
     {
-      "champ": "Sivir",
-      "role": "adc",
-      "n": 14,
-      "hit": 57.1
-    },
-    {
       "champ": "Jax",
       "role": "top",
       "n": 21,
+      "hit": 57.1
+    },
+    {
+      "champ": "Sivir",
+      "role": "adc",
+      "n": 14,
       "hit": 57.1
     },
     {
@@ -995,18 +995,6 @@
       "hit": 52.8
     },
     {
-      "champ": "Aurora",
-      "role": "top",
-      "n": 8,
-      "hit": 50
-    },
-    {
-      "champ": "Kennen",
-      "role": "top",
-      "n": 8,
-      "hit": 50
-    },
-    {
       "champ": "Qiyana",
       "role": "jungle",
       "n": 16,
@@ -1016,6 +1004,18 @@
       "champ": "Lissandra",
       "role": "mid",
       "n": 10,
+      "hit": 50
+    },
+    {
+      "champ": "Aurora",
+      "role": "top",
+      "n": 8,
+      "hit": 50
+    },
+    {
+      "champ": "Kennen",
+      "role": "top",
+      "n": 8,
       "hit": 50
     },
     {
@@ -1796,15 +1796,15 @@
           "hit": 63.7
         },
         {
-          "champ": "Caitlyn",
-          "role": "adc",
-          "n": 33,
-          "hit": 63.6
-        },
-        {
           "champ": "Yone",
           "role": "mid",
           "n": 22,
+          "hit": 63.6
+        },
+        {
+          "champ": "Caitlyn",
+          "role": "adc",
+          "n": 33,
           "hit": 63.6
         },
         {
@@ -1922,15 +1922,15 @@
           "hit": 57.7
         },
         {
-          "champ": "Sivir",
-          "role": "adc",
-          "n": 14,
-          "hit": 57.1
-        },
-        {
           "champ": "Jax",
           "role": "top",
           "n": 21,
+          "hit": 57.1
+        },
+        {
+          "champ": "Sivir",
+          "role": "adc",
+          "n": 14,
           "hit": 57.1
         },
         {
@@ -1976,18 +1976,6 @@
           "hit": 52.8
         },
         {
-          "champ": "Aurora",
-          "role": "top",
-          "n": 8,
-          "hit": 50
-        },
-        {
-          "champ": "Kennen",
-          "role": "top",
-          "n": 8,
-          "hit": 50
-        },
-        {
           "champ": "Qiyana",
           "role": "jungle",
           "n": 16,
@@ -1997,6 +1985,18 @@
           "champ": "Lissandra",
           "role": "mid",
           "n": 10,
+          "hit": 50
+        },
+        {
+          "champ": "Aurora",
+          "role": "top",
+          "n": 8,
+          "hit": 50
+        },
+        {
+          "champ": "Kennen",
+          "role": "top",
+          "n": 8,
           "hit": 50
         },
         {
@@ -2678,15 +2678,15 @@
           "hit": 70.2
         },
         {
-          "champ": "LeeSin",
-          "role": "jungle",
-          "n": 39,
-          "hit": 69.2
-        },
-        {
           "champ": "Trundle",
           "role": "jungle",
           "n": 26,
+          "hit": 69.2
+        },
+        {
+          "champ": "LeeSin",
+          "role": "jungle",
+          "n": 39,
           "hit": 69.2
         },
         {
@@ -2822,15 +2822,15 @@
           "hit": 61
         },
         {
-          "champ": "Ezreal",
-          "role": "adc",
-          "n": 100,
-          "hit": 60
-        },
-        {
           "champ": "Olaf",
           "role": "top",
           "n": 30,
+          "hit": 60
+        },
+        {
+          "champ": "Ezreal",
+          "role": "adc",
+          "n": 100,
           "hit": 60
         },
         {
@@ -2864,14 +2864,14 @@
           "hit": 57.8
         },
         {
-          "champ": "Taliyah",
-          "role": "mid",
+          "champ": "Kalista",
+          "role": "adc",
           "n": 16,
           "hit": 56.3
         },
         {
-          "champ": "Kalista",
-          "role": "adc",
+          "champ": "Taliyah",
+          "role": "mid",
           "n": 16,
           "hit": 56.3
         },
@@ -2918,27 +2918,27 @@
           "hit": 52.9
         },
         {
-          "champ": "Ahri",
-          "role": "mid",
-          "n": 46,
-          "hit": 50
-        },
-        {
-          "champ": "Aurora",
-          "role": "top",
-          "n": 10,
-          "hit": 50
-        },
-        {
           "champ": "Sylas",
           "role": "mid",
           "n": 14,
           "hit": 50
         },
         {
+          "champ": "Ahri",
+          "role": "mid",
+          "n": 46,
+          "hit": 50
+        },
+        {
           "champ": "Sivir",
           "role": "adc",
           "n": 34,
+          "hit": 50
+        },
+        {
+          "champ": "Aurora",
+          "role": "top",
+          "n": 10,
           "hit": 50
         },
         {
@@ -3596,15 +3596,15 @@
           "hit": 77
         },
         {
-          "champ": "Ornn",
-          "role": "top",
-          "n": 39,
-          "hit": 76.9
-        },
-        {
           "champ": "Zoe",
           "role": "mid",
           "n": 13,
+          "hit": 76.9
+        },
+        {
+          "champ": "Ornn",
+          "role": "top",
+          "n": 39,
           "hit": 76.9
         },
         {
@@ -3698,15 +3698,15 @@
           "hit": 68.3
         },
         {
-          "champ": "Leblanc",
-          "role": "mid",
-          "n": 31,
-          "hit": 67.7
-        },
-        {
           "champ": "LeeSin",
           "role": "jungle",
           "n": 99,
+          "hit": 67.7
+        },
+        {
+          "champ": "Leblanc",
+          "role": "mid",
+          "n": 31,
           "hit": 67.7
         },
         {
@@ -3788,6 +3788,12 @@
           "hit": 63.6
         },
         {
+          "champ": "Maokai",
+          "role": "jungle",
+          "n": 30,
+          "hit": 63.3
+        },
+        {
           "champ": "Ezreal",
           "role": "adc",
           "n": 218,
@@ -3797,12 +3803,6 @@
           "champ": "Aurora",
           "role": "mid",
           "n": 98,
-          "hit": 63.3
-        },
-        {
-          "champ": "Maokai",
-          "role": "jungle",
-          "n": 30,
           "hit": 63.3
         },
         {
@@ -3824,6 +3824,12 @@
           "hit": 63
         },
         {
+          "champ": "Poppy",
+          "role": "jungle",
+          "n": 16,
+          "hit": 62.5
+        },
+        {
           "champ": "Sylas",
           "role": "mid",
           "n": 32,
@@ -3839,12 +3845,6 @@
           "champ": "Aphelios",
           "role": "adc",
           "n": 8,
-          "hit": 62.5
-        },
-        {
-          "champ": "Poppy",
-          "role": "jungle",
-          "n": 16,
           "hit": 62.5
         },
         {
@@ -3902,15 +3902,15 @@
           "hit": 59.8
         },
         {
-          "champ": "Corki",
-          "role": "adc",
-          "n": 109,
-          "hit": 59.6
-        },
-        {
           "champ": "Renekton",
           "role": "top",
           "n": 114,
+          "hit": 59.6
+        },
+        {
+          "champ": "Corki",
+          "role": "adc",
+          "n": 109,
           "hit": 59.6
         },
         {
@@ -3986,14 +3986,14 @@
           "hit": 52.9
         },
         {
-          "champ": "Aatrox",
-          "role": "jungle",
+          "champ": "Lissandra",
+          "role": "mid",
           "n": 21,
           "hit": 52.4
         },
         {
-          "champ": "Lissandra",
-          "role": "mid",
+          "champ": "Aatrox",
+          "role": "jungle",
           "n": 21,
           "hit": 52.4
         },
@@ -4004,9 +4004,9 @@
           "hit": 52.1
         },
         {
-          "champ": "Aurora",
+          "champ": "Jax",
           "role": "top",
-          "n": 18,
+          "n": 34,
           "hit": 50
         },
         {
@@ -4016,15 +4016,15 @@
           "hit": 50
         },
         {
-          "champ": "Kennen",
+          "champ": "Aurora",
           "role": "top",
-          "n": 12,
+          "n": 18,
           "hit": 50
         },
         {
-          "champ": "Jax",
+          "champ": "Kennen",
           "role": "top",
-          "n": 34,
+          "n": 12,
           "hit": 50
         },
         {

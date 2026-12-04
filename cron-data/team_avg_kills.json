@@ -1,19 +1,23 @@
 {
-  "generated_at": "2026-12-03T14:14:13.256Z",
+  "generated_at": "2026-12-04T20:12:32.336Z",
   "split_start": "2026-04-01",
   "fair_adjustment": 0,
   "teams": {
-    "SK Gaming": {
-      "avg_kills": 33.29,
-      "n_games": 35
-    },
     "Karmine": {
       "avg_kills": 28.57,
       "n_games": 70
     },
+    "Team Heretics": {
+      "avg_kills": 22,
+      "n_games": 34
+    },
     "Shifters": {
       "avg_kills": 31.3,
       "n_games": 43
+    },
+    "GIANTX": {
+      "avg_kills": 26.88,
+      "n_games": 58
     },
     "Fnatic": {
       "avg_kills": 25.88,
@@ -23,25 +27,21 @@
       "avg_kills": 27.25,
       "n_games": 51
     },
-    "Team Heretics": {
-      "avg_kills": 22,
-      "n_games": 34
-    },
-    "Vitality": {
-      "avg_kills": 27.87,
-      "n_games": 55
-    },
-    "G2 Esports": {
-      "avg_kills": 27.77,
-      "n_games": 66
+    "SK Gaming": {
+      "avg_kills": 33.29,
+      "n_games": 35
     },
     "KOI": {
       "avg_kills": 28.59,
       "n_games": 66
     },
-    "GIANTX": {
-      "avg_kills": 26.88,
-      "n_games": 58
+    "G2 Esports": {
+      "avg_kills": 27.77,
+      "n_games": 66
+    },
+    "Vitality": {
+      "avg_kills": 27.87,
+      "n_games": 55
     },
     "KT": {
       "avg_kills": 27.31,
