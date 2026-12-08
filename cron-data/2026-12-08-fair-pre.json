@@ -16,6 +16,22 @@
         "CBLOL"
       ],
       "fair_lines": []
+    },
+    {
+      "captured_at": "2026-12-08T22:47:44.749Z",
+      "ligas": [
+        "LCK",
+        "LPL"
+      ],
+      "fair_lines": []
+    },
+    {
+      "captured_at": "2026-12-08T22:47:45.359Z",
+      "ligas": [
+        "LEC",
+        "CBLOL"
+      ],
+      "fair_lines": []
     }
   ]
 }

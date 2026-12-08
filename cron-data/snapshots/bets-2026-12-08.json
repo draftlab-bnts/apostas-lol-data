@@ -1,5 +1,5 @@
 {
-  "exported_at": "2026-12-08T01:18:59.712Z",
+  "exported_at": "2026-12-08T23:09:16.022Z",
   "total_bets": 1430,
   "bets": [
     {
@@ -19551,7 +19551,7 @@
           "fair_line_source": "user_bet_backfill_2026-05-29",
           "lolesports_game_id": "115548668059589341",
           "lolesports_match_id": "115548668059589340",
-          "fair_line_backfill_note": "Backfill from pickLine 26.5 (odd 1.76). Rule: odd<1.72 → pickLine-1 (=fair@1.83 ref); else pickLine exato."
+          "fair_line_backfill_note": "Backfill from pickLine 26.5 (odd 1.76). Rule: odd<1.72 ��� pickLine-1 (=fair@1.83 ref); else pickLine exato."
         },
         "bet_id_bookmaker": "4880303522",
         "bet_placed_at_meta": {
