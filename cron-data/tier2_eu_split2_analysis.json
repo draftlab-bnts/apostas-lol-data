@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T09:29:37.377Z",
+  "generated_at": "2026-12-16T05:33:37.430Z",
   "split_start": "2026-04-01",
   "line": 29.5,
   "stake": 100,
@@ -16,7 +16,7 @@
     "Rift Legends"
   ],
   "totals": {
-    "games_analyzed": 1616,
+    "games_analyzed": 1617,
     "2peel": {
       "n": 353,
       "hit": 44.2,
@@ -65,7 +65,7 @@
       }
     },
     "LFL": {
-      "total_games": 158,
+      "total_games": 159,
       "2peel": {
         "n": 20,
         "hit": 70,
