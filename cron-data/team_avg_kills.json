@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T20:38:56.073Z",
+  "generated_at": "2026-12-17T17:32:15.522Z",
   "split_start": "2026-04-01",
   "fair_adjustment": 0,
   "teams": {
@@ -139,37 +139,37 @@
       "avg_kills": 20.77,
       "n_games": 13
     },
-    "Fluxo": {
-      "avg_kills": 24.95,
-      "n_games": 44
-    },
-    "RED Kalunga": {
-      "avg_kills": 26.78,
-      "n_games": 55
-    },
     "LOUD": {
       "avg_kills": 27.07,
       "n_games": 54
-    },
-    "paiN Gaming": {
-      "avg_kills": 26.52,
-      "n_games": 42
-    },
-    "Los Grandes": {
-      "avg_kills": 27.49,
-      "n_games": 69
-    },
-    "Leviatan Esports": {
-      "avg_kills": 25.96,
-      "n_games": 27
     },
     "VKS": {
       "avg_kills": 26.51,
       "n_games": 45
     },
+    "Fluxo": {
+      "avg_kills": 24.95,
+      "n_games": 44
+    },
+    "Los Grandes": {
+      "avg_kills": 27.49,
+      "n_games": 69
+    },
+    "RED Kalunga": {
+      "avg_kills": 26.78,
+      "n_games": 55
+    },
     "FURIA": {
       "avg_kills": 26.33,
       "n_games": 60
+    },
+    "paiN Gaming": {
+      "avg_kills": 26.52,
+      "n_games": 42
+    },
+    "Leviatan Esports": {
+      "avg_kills": 25.96,
+      "n_games": 27
     },
     "LYON": {
       "avg_kills": 25.95,

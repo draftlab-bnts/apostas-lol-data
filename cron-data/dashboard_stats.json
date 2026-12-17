@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T20:38:56.070Z",
+  "generated_at": "2026-12-17T17:32:15.519Z",
   "split_start": "2026-04-01",
   "line_fallback": 29.5,
   "line_sources": {
@@ -42,10 +42,10 @@
     "user_bet@1.60_minus1": 3,
     "user_bet@1.82": 3,
     "user_bet@1.65_minus1": 7,
-    "user_bet@1.62_minus1": 1,
     "user_bet@1.48_minus1": 1,
     "user_bet@1.67_minus1": 1,
     "user_bet@2.30": 1,
+    "user_bet@1.62_minus1": 1,
     "user_bet@1.94": 1,
     "user_bet@2.10": 1,
     "user_bet@1.66_minus1": 1
@@ -532,16 +532,16 @@
       "small_sample": false
     },
     {
-      "name": "paiN Gaming",
+      "name": "LOS",
       "lg": "CBLOL",
-      "n": 10,
+      "n": 12,
       "hit": 50,
       "small_sample": false
     },
     {
-      "name": "LOS",
+      "name": "paiN Gaming",
       "lg": "CBLOL",
-      "n": 12,
+      "n": 10,
       "hit": 50,
       "small_sample": false
     },
@@ -1513,16 +1513,16 @@
           "small_sample": false
         },
         {
-          "name": "paiN Gaming",
+          "name": "LOS",
           "lg": "CBLOL",
-          "n": 10,
+          "n": 12,
           "hit": 50,
           "small_sample": false
         },
         {
-          "name": "LOS",
+          "name": "paiN Gaming",
           "lg": "CBLOL",
-          "n": 12,
+          "n": 10,
           "hit": 50,
           "small_sample": false
         },
@@ -2486,14 +2486,14 @@
           "small_sample": false
         },
         {
-          "name": "RED Kalunga",
+          "name": "Keyd Stars",
           "lg": "CBLOL",
           "n": 6,
           "hit": 50,
           "small_sample": false
         },
         {
-          "name": "Keyd Stars",
+          "name": "RED Kalunga",
           "lg": "CBLOL",
           "n": 6,
           "hit": 50,
